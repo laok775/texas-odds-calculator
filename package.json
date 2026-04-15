@@ -1,0 +1,14 @@
+{
+  "name": "texas-odds-calculator",
+  "version": "1.0.0",
+  "description": "德州扑克概率计算器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "poker-odds-calculator": "^0.4.0",
+    "svg-cards": "^4.0.0"
+  }
+}
