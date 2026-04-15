@@ -85,7 +85,7 @@ MIT License
 
 ## 👨‍💻 作者
 
-狂爷的猫崽 AI
+MaoZai AI
 
 ---
 
