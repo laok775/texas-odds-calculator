@@ -2,6 +2,11 @@
 
 一个基于 Web 的德州扑克胜率计算工具，使用蒙特卡洛模拟计算玩家胜率。
 
+####实际效果
+
+<img width="400" height="1045" alt="image" src="https://github.com/user-attachments/assets/b33f5747-2262-40fa-93e8-e660a54aa759" />
+<img width="400" height="1045" alt="image" src="https://github.com/user-attachments/assets/aea47fc1-179e-4909-be1a-531a00715878" />
+
 ## 🌐 在线演示
 
 （部署后填写你的服务器地址）
